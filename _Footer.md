@@ -1,0 +1,1 @@
+© 2024 CORE. Tous droits réservés.
