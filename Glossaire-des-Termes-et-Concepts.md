@@ -1,0 +1,8 @@
+- **Coach** : Personne responsable de la gestion et de la stratégie d'une équipe. Un coach peut accéder aux données de récupération et de performance des joueurs pour optimiser les rotations et le jeu.
+- **Récupération Active** : Phase de repos après un effort intense où le joueur se prépare à revenir sur la glace.
+- **Score de Récupération (rec_score)** : Indicateur calculé pour estimer si un joueur est prêt à retourner au jeu.
+- **Zone d'Intensité** : Niveau d'effort des joueurs, représenté par différentes zones de fréquence cardiaque (zone1 à zone5).
+- **Rythme Cardiaque (Heart Rate)** : Mesure des battements cardiaques par minute, utilisée pour évaluer la fatigue et la récupération.
+- **Dispositif Connecté** : Appareil porté par les joueurs pour collecter les données physiologiques en temps réel.
+- **Rotation des Joueurs** : Processus de remplacement rapide des joueurs pour maintenir une intensité optimale.
+- **Algorithme de Récupération** : Ensemble de règles et calculs pour interpréter les données de récupération.
